@@ -1,16 +1,20 @@
-## Hi there 👋
+# Christian Ransonette
 
-<!--
-**CBRanso/CBRanso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Specialist on a small IT team. I wear many hats, with a primary focus on security.
 
-Here are some ideas to get you started:
+### What I do
+- Run phishing simulations and security awareness training
+- Manage endpoint protection, patching and backups
+- Configure VPN and firewall policies
+- Perform device forensics and data recovery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Education and certifications
+M.S. Cybersecurity and Information Assurance · CompTIA SecurityX (formerly CASP+) · PenTest+ · CySA+ · Security+ · Network+
+
+### Experience with
+EDR · Patch management · Email security · Backups · VMware · Azure · Entra ID · Intune · Active Directory · PowerShell (AI-assisted)
+
+### Currently building
+A Wazuh home lab, documented here as I go.
+
+[Portfolio](https://christianransonette.wordpress.com/) · [LinkedIn](https://www.linkedin.com/in/christian-ransonette-5159a7105/)
